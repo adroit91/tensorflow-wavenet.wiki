@@ -2,7 +2,7 @@
 Audio can be heard here:
 [Samples generated from tensorflow-wavenet](https://soundcloud.com/adroit_91/sets/tensorflow-wavenet-generated-samples)
 
-Code was fresh as of 26th September, and parameters used were:
+Data used for training was complete VCTK corpus. Code was fresh as of 26th September, and parameters used were:
 
 {
 
