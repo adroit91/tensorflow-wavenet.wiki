@@ -33,3 +33,5 @@ Learning rate = 0.002
 NUM_STEPS = 240000 -- But, GPU (Titan X 12GB) went out of memory at 36423 steps.
 
 SAMPLE_SIZE = 100000
+
+Loss was between 2 & 2.1
