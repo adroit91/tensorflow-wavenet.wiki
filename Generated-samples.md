@@ -4,6 +4,7 @@ Audio can be heard here:
 
 Data used for training was complete VCTK corpus. Code was fresh as of 26th September, and parameters used were:
 
+```json
 {
 
     "filter_width": 2,
@@ -27,6 +28,7 @@ Data used for training was complete VCTK corpus. Code was fresh as of 26th Septe
     "use_biases": true
 
 }
+```
 
 Learning rate = 0.002
 
